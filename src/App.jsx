@@ -11,15 +11,15 @@ export default function Portfolio() {
       title: "Task Manager",
       type: "mern",
       desc: "Full MERN app with authentication, boards & tasks",
-      live: "#",
-      github: "#",
+      live: "https://task-frontend-neon.vercel.app",
+      github: "https://github.com/Nitinkumar014",
     },
     {
       title: "Todo App",
       type: "mern",
       desc: "Dynamic todo app with backend storage",
-      live: "#",
-      github: "#",
+      live: "https://todo-frontend-nine-phi.vercel.app",
+      github: "https://github.com/Nitinkumar014",
     },
   ];
 
